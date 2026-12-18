@@ -51,3 +51,6 @@
 ### 设置与关于
 
 <img width="956" height="606" alt="设置与关于界面" src="https://github.com/user-attachments/assets/7777e3f1-e4e9-4344-94ee-cca5b4a01ab8" />
+
+
+解压即用
